@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Akriti Das - Business Analyst & Data Analyst</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #1e293b;
+      --accent: #2563eb;
+      --text: #334155;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+
+    .resume-actions {
+      max-width: 850px;
+      margin: 0 auto 1.5rem auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.2rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-secondary { background: #ffffff; color: var(--primary); border: 1px solid var(--border); }
+
+    .resume-container {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+
+    .header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .header h1 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .header h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 0.25rem;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      margin-top: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .contact-bar span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .section {
+      margin-bottom: 1.75rem;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .summary {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.25rem;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--primary);
+    }
+
+    .item-subtitle {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+
+    .item-date {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .item-desc {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-top: 0.35rem;
+    }
+
+    .bullet-list {
+      padding-left: 1.2rem;
+      margin-top: 0.35rem;
+    }
+
+    .bullet-list li {
+      font-size: 0.875rem;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+
+    .skills-block {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 0.5rem 1rem;
+      font-size: 0.875rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .skills-label {
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .resume-actions { display: none; }
+      .resume-container { box-shadow: none; border: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="resume-actions">
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">
+      <i class="fas fa-arrow-left"></i> Back to Portfolio
+    </a>
+    <div style="display: flex; gap: 0.75rem;">
+      <button onclick="window.print()" class="btn btn-secondary">
+        <i class="fas fa-print"></i> Print / Save as PDF
+      </button>
+      <a href="{{ url_for('download_resume') }}" class="btn btn-primary">
+        <i class="fas fa-file-download"></i> Download Resume PDF
+      </a>
+    </div>
+  </div>
+
+  <div class="resume-container">
+    <!-- Header -->
+    <div class="header" style="display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;">
+      <div style="flex: 1;">
+        <h1>{{ profile.name }}</h1>
+        <h2>{{ profile.tagline }}</h2>
+        <div class="contact-bar">
+          <span><i class="fas fa-envelope"></i> {{ profile.contact.email }}</span>
+          <span><i class="fas fa-phone"></i> {{ profile.contact.phone }}</span>
+          <span><i class="fas fa-map-marker-alt"></i> {{ profile.contact.location }}</span>
+          <span><i class="fab fa-linkedin"></i> linkedin.com/in/akriti-das</span>
+          <span><i class="fab fa-github"></i> github.com/akritidas</span>
+        </div>
+      </div>
+      {% if has_profile_image %}
+        <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden; border: 3px solid var(--accent); flex-shrink: 0;">
+          <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Akriti Das" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Summary -->
+    <div class="section">
+      <div class="section-title">Professional Summary</div>
+      <p class="summary">
+        {{ profile.bio }} Demonstrates combined strength in Python programming, SQL database management, statistical data analysis, and dashboard visualization (Power BI & Tableau) coupled with structured software testing methodologies.
+      </p>
+    </div>
+
+    <!-- Target Roles -->
+    <div class="section">
+      <div class="section-title">Target Objective</div>
+      <p class="summary" style="font-weight: 600; color: var(--accent);">
+        Target Roles: {{ profile.target_roles | join(' | ') }}
+      </p>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-block">
+        <div class="skills-label">Programming:</div>
+        <div>{{ profile.skills.programming | join(', ') }}</div>
+      </div>
+      <div class="skills-block">
+        <div class="skills-label">Analytics & BI:</div>
+        <div>{{ profile.skills.analytics | join(', ') }}</div>
+      </div>
+      <div class="skills-block">
+        <div class="skills-label">Python / Data:</div>
+        <div>{{ profile.skills.python_data | join(', ') }}</div>
+      </div>
+      <div class="skills-block">
+        <div class="skills-label">Database:</div>
+        <div>{{ profile.skills.database | join(', ') }}</div>
+      </div>
+      <div class="skills-block">
+        <div class="skills-label">Testing & SDLC:</div>
+        <div>{{ profile.skills.testing_sdlc | join(', ') }}</div>
+      </div>
+      <div class="skills-block">
+        <div class="skills-label">Tools & OS:</div>
+        <div>{{ profile.skills.tools | join(', ') }}</div>
+      </div>
+    </div>
+
+    <!-- Key Projects -->
+    <div class="section">
+      <div class="section-title">Key Analytics & Software Projects</div>
+      {% for proj in profile.projects %}
+        <div style="margin-bottom: 1rem;">
+          <div class="item-header">
+            <span class="item-title">{{ proj.title }}</span>
+            <span class="item-subtitle">{{ proj.technologies | join(', ') }}</span>
+          </div>
+          <p class="item-desc">{{ proj.description }}</p>
+          <ul class="bullet-list">
+            {% for feat in proj.features[:3] %}
+              <li>{{ feat }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Experience -->
+    <div class="section">
+      <div class="section-title">Experience</div>
+      {% for exp in profile.experience %}
+        <div>
+          <div class="item-header">
+            <div>
+              <span class="item-title">{{ exp.role }}</span> — <span class="item-subtitle">{{ exp.organization }}</span>
+            </div>
+            <span class="item-date">{{ exp.duration }}</span>
+          </div>
+          <p class="item-desc">{{ exp.description }}</p>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+      <div class="section-title">Education</div>
+      {% for edu in profile.education %}
+        <div style="margin-bottom: 0.75rem;">
+          <div class="item-header">
+            <div>
+              <span class="item-title">{{ edu.degree }}</span> — <span class="item-subtitle">{{ edu.institution }}</span>
+            </div>
+            <span class="item-date">{{ edu.duration }}</span>
+          </div>
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted);">{{ edu.status }}</div>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Certifications -->
+    <div class="section">
+      <div class="section-title">Certifications</div>
+      <ul class="bullet-list">
+        {% for cert in profile.certifications %}
+          <li><strong>{{ cert.title }}</strong> — {{ cert.issuer }} ({{ cert.domain }})</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
