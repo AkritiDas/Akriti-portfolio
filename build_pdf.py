@@ -78,8 +78,8 @@ story.append(Spacer(1, 6))
 story.append(HRFlowable(width='100%', thickness=1.5, color=colors.HexColor('#2563eb'), spaceBefore=2, spaceAfter=8))
 
 # Summary
-story.append(Paragraph('PROFESSIONAL SUMMARY', sec_heading))
-story.append(Paragraph('Business Analytics MBA student with a strong B.Tech Computer Science Engineering foundation. Skilled in Python, SQL, Power BI, Tableau, Excel analytics, and Flask web applications. Seeking entry-level Business Analyst and Data Analyst roles.', body_style))
+story.append(Paragraph('PROFESSIONAL SUMMARY & TARGET ROLES', sec_heading))
+story.append(Paragraph('Business Analytics MBA student with a strong B.Tech Computer Science Engineering foundation. Skilled in Python, SQL, Power BI, Tableau, Excel analytics, and Flask web applications.<br/><b>Target Roles:</b> Business Analyst Trainee | Associate Business Analyst | Business Advisory Analyst | Business Analyst (0–1 yrs) | Management Trainee – Analytics | Business/Data Analyst | Reporting Analyst | MIS Analyst | Operations Analyst', body_style))
 story.append(Spacer(1, 6))
 
 # Technical Skills

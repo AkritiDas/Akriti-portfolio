@@ -7,12 +7,17 @@
 /* --------------------------------------------------------------------------
    1. CSS Custom Variables & Root Definitions
    -------------------------------------------------------------------------- */
-:root {
-  /* Color Palette - Premium Navy Blue Theme */
-  --bg-primary: #0a1128;         /* Deep Midnight Navy */
-  --bg-secondary: #0f1738;       /* Deep Navy Surface */
-  --bg-card: #14224d;            /* Rich Slate Navy Card */
-  --bg-card-hover: #1d306b;      /* Navy Card Hover */
+:root,
+[data-theme="dark"] {
+  /* Color Palette - Premium Navy Dark Theme Default */
+  --bg-primary: #0a1128;
+  /* Deep Midnight Navy */
+  --bg-secondary: #0f1738;
+  /* Deep Navy Surface */
+  --bg-card: #14224d;
+  /* Rich Slate Navy Card */
+  --bg-card-hover: #1d306b;
+  /* Navy Card Hover */
   --bg-nav: rgba(10, 17, 40, 0.92);
 
   --text-primary: #f8fafc;
@@ -20,8 +25,10 @@
   --text-muted: #94a3b8;
   --text-inverse: #0a1128;
 
-  --accent-primary: #38bdf8;      /* Electric Sky Blue */
-  --accent-secondary: #2dd4bf;    /* Teal Accent */
+  --accent-primary: #38bdf8;
+  /* Electric Sky Blue */
+  --accent-secondary: #2dd4bf;
+  /* Teal Accent */
   --accent-gradient: linear-gradient(135deg, #2563eb 0%, #38bdf8 50%, #2dd4bf 100%);
   --accent-subtle: rgba(56, 189, 248, 0.12);
 
@@ -30,7 +37,7 @@
 
   --badge-bg: rgba(56, 189, 248, 0.15);
   --badge-text: #38bdf8;
-  
+
   --highlight-bg: rgba(37, 99, 235, 0.22);
   --highlight-border: #60a5fa;
 
@@ -51,43 +58,52 @@
   --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Dark / Light Theme Overrides - Navy Theme Default */
-[data-theme="dark"], [data-theme="light"] {
-  --bg-primary: #0a1128;
-  --bg-secondary: #0f1738;
-  --bg-card: #14224d;
-  --bg-card-hover: #1d306b;
-  --bg-nav: rgba(10, 17, 40, 0.92);
+/* Light Mode Theme Overrides */
+[data-theme="light"] {
+  --bg-primary: #f8fafc;
+  /* Cool Slate Light */
+  --bg-secondary: #ffffff;
+  /* Pure White Surface */
+  --bg-card: #ffffff;
+  /* White Card */
+  --bg-card-hover: #f1f5f9;
+  /* Light Hover */
+  --bg-nav: rgba(255, 255, 255, 0.92);
 
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
-  --text-inverse: #0a1128;
+  --text-primary: #0f172a;
+  /* Deep Slate Text */
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
 
-  --accent-primary: #38bdf8;
-  --accent-secondary: #2dd4bf;
-  --accent-gradient: linear-gradient(135deg, #2563eb 0%, #38bdf8 50%, #2dd4bf 100%);
-  --accent-subtle: rgba(56, 189, 248, 0.12);
+  --accent-primary: #2563eb;
+  /* Royal Blue */
+  --accent-secondary: #0d9488;
+  /* Teal */
+  --accent-gradient: linear-gradient(135deg, #2563eb 0%, #0284c7 50%, #0d9488 100%);
+  --accent-subtle: rgba(37, 99, 235, 0.08);
 
-  --border-color: rgba(255, 255, 255, 0.12);
-  --border-highlight: #38bdf8;
+  --border-color: #e2e8f0;
+  --border-highlight: #cbd5e1;
 
-  --badge-bg: rgba(56, 189, 248, 0.15);
-  --badge-text: #38bdf8;
+  --badge-bg: #e0f2fe;
+  --badge-text: #0369a1;
 
-  --highlight-bg: rgba(37, 99, 235, 0.22);
-  --highlight-border: #60a5fa;
+  --highlight-bg: #eff6ff;
+  --highlight-border: #3b82f6;
 
-  --shadow-sm: 0 2px 4px 0 rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 6px 12px -2px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 12px 24px -4px rgba(0, 0, 0, 0.5);
-  --shadow-hover: 0 20px 30px -5px rgba(56, 189, 248, 0.3);
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 20px 25px -5px rgba(37, 99, 235, 0.15), 0 10px 10px -5px rgba(37, 99, 235, 0.04);
 }
 
 /* --------------------------------------------------------------------------
    2. Reset & Base Typography
    -------------------------------------------------------------------------- */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -194,7 +210,8 @@ img {
   padding: 0.25rem 0;
 }
 
-.nav-link:hover, .nav-link.active {
+.nav-link:hover,
+.nav-link.active {
   color: var(--accent-primary);
 }
 
@@ -366,6 +383,7 @@ img {
 .section-title span {
   background: var(--accent-gradient);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -379,7 +397,7 @@ img {
   display: flex;
   align-items: center;
   background: radial-gradient(circle at 10% 20%, var(--accent-subtle) 0%, transparent 40%),
-              radial-gradient(circle at 90% 80%, var(--accent-subtle) 0%, transparent 40%);
+    radial-gradient(circle at 90% 80%, var(--accent-subtle) 0%, transparent 40%);
 }
 
 .hero-grid {
@@ -415,6 +433,7 @@ img {
 .hero-title .name-gradient {
   background: var(--accent-gradient);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -749,7 +768,8 @@ img {
   transition: all var(--transition-fast);
 }
 
-.filter-btn.active, .filter-btn:hover {
+.filter-btn.active,
+.filter-btn:hover {
   background: var(--accent-primary);
   color: #ffffff;
   border-color: var(--accent-primary);
@@ -1153,20 +1173,38 @@ textarea.form-control {
   animation: slideInRight 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.toast-success { background: #059669; }
-.toast-danger { background: #dc2626; }
-.toast-info { background: #0284c7; }
+.toast-success {
+  background: #059669;
+}
+
+.toast-danger {
+  background: #dc2626;
+}
+
+.toast-info {
+  background: #0284c7;
+}
 
 @keyframes slideInRight {
-  from { transform: translateX(100%); opacity: 0; }
-  to { transform: translateX(0); opacity: 1; }
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
 }
 
 /* --------------------------------------------------------------------------
    13. Responsive Breakpoints
    -------------------------------------------------------------------------- */
 @media (max-width: 992px) {
-  .hero-grid, .about-grid, .contact-grid {
+
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
