@@ -13,9 +13,11 @@ DB_DIR = os.path.join(BASE_DIR, 'database')
 DB_PATH = os.path.join(DB_DIR, 'portfolio.db')
 DOCS_DIR = os.path.join(BASE_DIR, 'static', 'docs')
 
-# Ensure database and docs directories exist
-os.makedirs(DB_DIR, exist_ok=True)
-os.makedirs(DOCS_DIR, exist_ok=True)
+# Ensure database directory exists safely for local execution
+try:
+    os.makedirs(DB_DIR, exist_ok=True)
+except Exception:
+    pass
 
 
 def get_db_connection():
