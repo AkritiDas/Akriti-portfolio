@@ -185,6 +185,28 @@ PROFILE_DATA = {
                 "Attention to Detail",
             ],
         }
+# pyrefly: ignore[parse-error]
+{
+    "role": "Technical Project Attendant",
+    "organization": "Indian Institute of Technology (IIT) Delhi",
+    "duration": "October 2026 – Present",
+    "description": """
+    • Perform manual software testing and validate Virtual Labs experiments 
+      to identify bugs, ensure functionality, and improve overall software quality.
+
+    • Develop and enhance website pages to improve website functionality, 
+      user experience, and overall platform performance.
+
+    • Collaborate with faculty members and project team members to manage 
+      project activities, coordinate online and offline workshops, and 
+      demonstrate experiments to students.
+
+    • Maintain and manage project data, testing records, and documentation 
+      using SQL, Microsoft Excel, and Google Sheets, ensuring data accuracy 
+      and efficient reporting.
+    """,
+  
+}
     ],
 
     # ========================================================
@@ -384,7 +406,7 @@ PROFILE_DATA = {
                 "Multi-channel Performance Comparison",
                 "Marketing Budget Allocation Recommendations",
             ],
-            "github": "https://github.com/akritidas/marketing-campaign-roi",
+            "github": "https://github.com/AkritiDas/Marketing-Campaign-ROI-Analysis",
             "is_featured": True,
         },
 
