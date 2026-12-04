@@ -184,8 +184,7 @@ PROFILE_DATA = {
                 "Teamwork",
                 "Attention to Detail",
             ],
-        }
-# pyrefly: ignore[parse-error]
+        },
 {
     "role": "Technical Project Attendant",
     "organization": "Indian Institute of Technology (IIT) Delhi",
