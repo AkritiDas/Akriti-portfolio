@@ -14,15 +14,15 @@
         <div class="hero-badge-pill">
           <i class="fas fa-graduation-cap"></i> {{ profile.tagline }}
         </div>
-        
+
         <h1 class="hero-title">
           Hi, I'm <span class="name-gradient">{{ profile.name }}</span>
         </h1>
-        
+
         <h2 class="hero-subtitle">
           Business & Data Analytics | Software Development
         </h2>
-        
+
         <p class="hero-bio">
           "{{ profile.bio }}"
         </p>
@@ -40,15 +40,19 @@
         </div>
 
         <div style="display: flex; align-items: center; gap: 1rem;">
-          <span style="font-size: 0.875rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Profiles:</span>
+          <span
+            style="font-size: 0.875rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Profiles:</span>
           <div class="social-links">
-            <a href="{{ profile.contact.linkedin }}" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn Profile">
+            <a href="{{ profile.contact.linkedin }}" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="LinkedIn Profile">
               <i class="fab fa-linkedin-in"></i>
             </a>
-            <a href="{{ profile.contact.github }}" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub Profile">
+            <a href="{{ profile.contact.github }}" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="GitHub Profile">
               <i class="fab fa-github"></i>
             </a>
-            <a href="{{ profile.contact.codechef }}" target="_blank" rel="noopener noreferrer" class="social-icon" title="CodeChef Profile">
+            <a href="{{ profile.contact.codechef }}" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="CodeChef Profile">
               <i class="fas fa-code"></i>
             </a>
           </div>
@@ -63,11 +67,12 @@
 
           <div class="profile-avatar-wrapper" id="profile-avatar-clickable" title="Click to upload a new photograph">
             {% if has_profile_image %}
-              <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Akriti Das Photograph" class="profile-avatar-img" id="profile-avatar-img">
+            <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Akriti Das Photograph"
+              class="profile-avatar-img" id="profile-avatar-img">
             {% else %}
-              <div class="profile-initials-fallback" id="profile-initials-fallback">
-                <span>AD</span>
-              </div>
+            <div class="profile-initials-fallback" id="profile-initials-fallback">
+              <span>AD</span>
+            </div>
             {% endif %}
 
             <div class="avatar-upload-overlay">
@@ -75,17 +80,22 @@
               <span>Change Photo</span>
             </div>
           </div>
-          
-          <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.2rem;">Akriti Das</h3>
-          <p style="font-size: 0.875rem; color: var(--accent-primary); font-weight: 600; margin-bottom: 0.5rem;">Fresher / Early-Career Analyst</p>
-          
+
+          <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.2rem;">Akriti
+            Das</h3>
+          <p style="font-size: 0.875rem; color: var(--accent-primary); font-weight: 600; margin-bottom: 0.5rem;">Fresher
+            / Early-Career Analyst</p>
+
           <div class="profile-photo-hint" id="photo-upload-hint">
             <i class="fas fa-camera"></i> Click photo to update anytime
           </div>
         </div>
 
-        <div style="padding: 1rem; background: var(--bg-primary); border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-top: 1.25rem; margin-bottom: 1.25rem;">
-          <div style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.35rem;">Core Expertise</div>
+        <div
+          style="padding: 1rem; background: var(--bg-primary); border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-top: 1.25rem; margin-bottom: 1.25rem;">
+          <div
+            style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.35rem;">
+            Core Expertise</div>
           <div style="font-size: 0.9rem; font-weight: 600; color: var(--text-primary);">
             Python • SQL • Excel • Power BI • Tableau • Flask • Business Analytics
           </div>
@@ -95,7 +105,7 @@
           <div class="role-title">Target Roles</div>
           <div class="role-chips">
             {% for role in profile.target_roles %}
-              <span class="badge-tag"><i class="fas fa-bullseye"></i> {{ role }}</span>
+            <span class="badge-tag"><i class="fas fa-bullseye"></i> {{ role }}</span>
             {% endfor %}
           </div>
         </div>
@@ -120,13 +130,19 @@
           Bridging Computer Science Technology with Strategic Business Insights
         </h3>
         <p>
-          I am a <strong>B.Tech Computer Science Engineering</strong> graduate currently pursuing my <strong>MBA in Business Analytics at Amity University, Noida</strong>. My unique academic trajectory equips me with both analytical rigor and technical development capabilities.
+          I am a <strong>B.Tech Computer Science Engineering</strong> graduate currently pursuing my <strong>MBA in
+            Business Analytics at Amity University, Noida</strong>. My unique academic trajectory equips me with both
+          analytical rigor and technical development capabilities.
         </p>
         <p>
-          I specialize in transforming raw datasets into actionable executive insights through <strong>SQL querying, Python data processing, Power BI/Tableau dashboard development</strong>, and web analytical applications built with <strong>Flask</strong>.
+          I specialize in transforming raw datasets into actionable executive insights through <strong>SQL querying,
+            Python data processing, Power BI/Tableau dashboard development</strong>, and web analytical applications
+          built with <strong>Flask</strong>.
         </p>
         <p>
-          Whether evaluating financial ROI, analyzing HR attrition trends, building interactive dashboards, or designing structured test scenarios, I bring strong problem-solving acumen, adaptability, and attention to detail to entry-level Business Analyst and Data Analyst roles.
+          Whether evaluating financial ROI, analyzing HR attrition trends, building interactive dashboards, or designing
+          structured test scenarios, I bring strong problem-solving acumen, adaptability, and attention to detail to
+          entry-level Business Analyst and Data Analyst roles.
         </p>
       </div>
 
@@ -183,9 +199,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.programming %}
-            <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
-              {{ skill }}
-            </span>
+          <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -198,9 +214,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.analytics %}
-            <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
-              {{ skill }}
-            </span>
+          <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -213,9 +229,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.python_data %}
-            <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
-              {{ skill }}
-            </span>
+          <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -228,9 +244,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.database %}
-            <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
-              {{ skill }}
-            </span>
+          <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -243,9 +259,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.web %}
-            <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
-              {{ skill }}
-            </span>
+          <span class="badge-tag {% if skill in profile.featured_skills %}highlight-skill{% endif %}">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -258,9 +274,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.testing_sdlc %}
-            <span class="badge-tag">
-              {{ skill }}
-            </span>
+          <span class="badge-tag">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -273,9 +289,9 @@
         </div>
         <div class="skill-list">
           {% for skill in profile.skills.tools %}
-            <span class="badge-tag">
-              {{ skill }}
-            </span>
+          <span class="badge-tag">
+            {{ skill }}
+          </span>
           {% endfor %}
         </div>
       </div>
@@ -306,50 +322,51 @@
 
     <div class="projects-grid">
       {% for proj in profile.projects %}
-        <div class="project-card {% if proj.is_featured %}featured-card{% endif %}" data-category="{{ proj.category }}">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-priority-badge">{{ proj.priority }}</span>
-              <span style="font-size: 1.1rem; color: var(--accent-primary);"><i class="fas fa-folder-open"></i></span>
-            </div>
-
-            <h3 class="project-title">{{ proj.title }}</h3>
-            <p class="project-description">{{ proj.description }}</p>
-
-            <div class="project-features">
-              <h5>Key Features & Capabilities</h5>
-              <ul class="feature-list">
-                {% for feat in proj.features %}
-                  <li>{{ feat }}</li>
-                {% endfor %}
-              </ul>
-            </div>
+      <div class="project-card {% if proj.is_featured %}featured-card{% endif %}" data-category="{{ proj.category }}">
+        <div class="project-top">
+          <div class="project-meta">
+            <span class="project-priority-badge">{{ proj.priority }}</span>
+            <span style="font-size: 1.1rem; color: var(--accent-primary);"><i class="fas fa-folder-open"></i></span>
           </div>
 
-          <div>
-            <div class="project-tech">
-              {% for tech in proj.technologies %}
-                <span class="tech-chip">{{ tech }}</span>
-              {% endfor %}
-            </div>
+          <h3 class="project-title">{{ proj.title }}</h3>
+          <p class="project-description">{{ proj.description }}</p>
 
-            <div class="project-footer">
-              <a href="{{ proj.github }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="padding: 0.45rem 0.9rem; font-size: 0.825rem;">
-                <i class="fab fa-github"></i> Repository
-              </a>
-              {% if proj.is_featured %}
-                <span style="font-size: 0.775rem; font-weight: 700; color: var(--accent-primary); margin-left: auto;">
-                  <i class="fas fa-star"></i> Featured
-                </span>
-              {% endif %}
-            </div>
-            {% if "placeholder" in proj.github %}
-              <div class="github-placeholder-note">
-                (Note: Replace placeholder repository URL with your actual GitHub link)
-              </div>
-            {% endif %}
+          <div class="project-features">
+            <h5>Key Features & Capabilities</h5>
+            <ul class="feature-list">
+              {% for feat in proj.features %}
+              <li>{{ feat }}</li>
+              {% endfor %}
+            </ul>
           </div>
         </div>
+
+        <div>
+          <div class="project-tech">
+            {% for tech in proj.technologies %}
+            <span class="tech-chip">{{ tech }}</span>
+            {% endfor %}
+          </div>
+
+          <div class="project-footer">
+            <a href="{{ proj.github }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"
+              style="padding: 0.45rem 0.9rem; font-size: 0.825rem;">
+              <i class="fab fa-github"></i> Repository
+            </a>
+            {% if proj.is_featured %}
+            <span style="font-size: 0.775rem; font-weight: 700; color: var(--accent-primary); margin-left: auto;">
+              <i class="fas fa-star"></i> Featured
+            </span>
+            {% endif %}
+          </div>
+          {% if "placeholder" in proj.github %}
+          <div class="github-placeholder-note">
+            (Note: Replace placeholder repository URL with your actual GitHub link)
+          </div>
+          {% endif %}
+        </div>
+      </div>
       {% endfor %}
     </div>
   </div>
@@ -367,31 +384,32 @@
 
     <div class="timeline-container">
       {% for exp in profile.experience %}
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-title">{{ exp.role }}</h3>
-                <div class="timeline-org">{{ exp.organization }}</div>
-              </div>
-              <span class="timeline-date"><i class="far fa-calendar-alt"></i> {{ exp.duration }}</span>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-title">{{ exp.role }}</h3>
+              <div class="timeline-org">{{ exp.organization }}</div>
             </div>
-            
-            <p class="timeline-desc">{{ exp.description }}</p>
+            <span class="timeline-date"><i class="far fa-calendar-alt"></i> {{ exp.duration }}</span>
+          </div>
 
-            <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">
-              Demonstrated Competencies:
-            </div>
-            <div class="skill-list">
-              {% for skill in exp.skills %}
-                <span class="badge-tag" style="font-size: 0.8rem; background: var(--bg-primary);">
-                  <i class="fas fa-check-circle" style="color: var(--accent-secondary);"></i> {{ skill }}
-                </span>
-              {% endfor %}
-            </div>
+          <p class="timeline-desc">{{ exp.description }}</p>
+
+          <div
+            style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">
+
+          </div>
+          <div class="skill-list">
+            {% for skill in exp.skills %}
+            <span class="badge-tag" style="font-size: 0.8rem; background: var(--bg-primary);">
+              <i class="fas fa-check-circle" style="color: var(--accent-secondary);"></i> {{ skill }}
+            </span>
+            {% endfor %}
           </div>
         </div>
+      </div>
       {% endfor %}
     </div>
   </div>
@@ -409,22 +427,22 @@
 
     <div class="timeline-container">
       {% for edu in profile.education %}
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="timeline-title">{{ edu.degree }}</h3>
-                <div class="timeline-org">{{ edu.institution }}</div>
-              </div>
-              <div style="text-align: right;">
-                <span class="timeline-date">{{ edu.duration }}</span>
-                <div class="timeline-status">{{ edu.status }}</div>
-              </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3 class="timeline-title">{{ edu.degree }}</h3>
+              <div class="timeline-org">{{ edu.institution }}</div>
             </div>
-            <p class="timeline-desc">{{ edu.highlight }}</p>
+            <div style="text-align: right;">
+              <span class="timeline-date">{{ edu.duration }}</span>
+              <div class="timeline-status">{{ edu.status }}</div>
+            </div>
           </div>
+          <p class="timeline-desc">{{ edu.highlight }}</p>
         </div>
+      </div>
       {% endfor %}
     </div>
   </div>
@@ -442,18 +460,18 @@
 
     <div class="cert-grid">
       {% for cert in profile.certifications %}
-        <div class="cert-card">
-          <div class="cert-icon">
-            <i class="fas fa-certificate"></i>
-          </div>
-          <div class="cert-info">
-            <h4>{{ cert.title }}</h4>
-            <div class="cert-issuer"><i class="fas fa-award"></i> {{ cert.issuer }}</div>
-            <div style="font-size: 0.775rem; font-weight: 600; color: var(--accent-primary); margin-top: 0.35rem;">
-              {{ cert.domain }}
-            </div>
+      <div class="cert-card">
+        <div class="cert-icon">
+          <i class="fas fa-certificate"></i>
+        </div>
+        <div class="cert-info">
+          <h4>{{ cert.title }}</h4>
+          <div class="cert-issuer"><i class="fas fa-award"></i> {{ cert.issuer }}</div>
+          <div style="font-size: 0.775rem; font-weight: 600; color: var(--accent-primary); margin-top: 0.35rem;">
+            {{ cert.domain }}
           </div>
         </div>
+      </div>
       {% endfor %}
     </div>
   </div>
@@ -512,13 +530,16 @@
         <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
           <div class="contact-label" style="margin-bottom: 0.75rem;">Online Professional Profiles</div>
           <div class="social-links">
-            <a href="{{ profile.contact.linkedin }}" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn">
+            <a href="{{ profile.contact.linkedin }}" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="LinkedIn">
               <i class="fab fa-linkedin-in"></i>
             </a>
-            <a href="{{ profile.contact.github }}" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub">
+            <a href="{{ profile.contact.github }}" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="GitHub">
               <i class="fab fa-github"></i>
             </a>
-            <a href="{{ profile.contact.codechef }}" target="_blank" rel="noopener noreferrer" class="social-icon" title="CodeChef">
+            <a href="{{ profile.contact.codechef }}" target="_blank" rel="noopener noreferrer" class="social-icon"
+              title="CodeChef">
               <i class="fas fa-code"></i>
             </a>
           </div>
@@ -534,22 +555,26 @@
         <form id="portfolio-contact-form" action="{{ url_for('contact') }}" method="POST">
           <div class="form-group">
             <label for="name" class="form-label">Full Name *</label>
-            <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Recruiter Name / Company" required>
+            <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Recruiter Name / Company"
+              required>
           </div>
 
           <div class="form-group">
             <label for="email" class="form-label">Email Address *</label>
-            <input type="email" id="email" name="email" class="form-control" placeholder="e.g. recruiter@company.com" required>
+            <input type="email" id="email" name="email" class="form-control" placeholder="e.g. recruiter@company.com"
+              required>
           </div>
 
           <div class="form-group">
             <label for="subject" class="form-label">Subject *</label>
-            <input type="text" id="subject" name="subject" class="form-control" placeholder="e.g. Business Analyst Opportunity Inquiry" required>
+            <input type="text" id="subject" name="subject" class="form-control"
+              placeholder="e.g. Business Analyst Opportunity Inquiry" required>
           </div>
 
           <div class="form-group">
             <label for="message" class="form-label">Message *</label>
-            <textarea id="message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+            <textarea id="message" name="message" class="form-control" placeholder="Write your message here..."
+              required></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary" id="form-submit-btn" style="width: 100%;">
