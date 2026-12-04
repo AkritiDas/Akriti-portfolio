@@ -352,7 +352,7 @@ PROFILE_DATA = {
                 "Product Demand & Margin Analysis",
                 "Strategic Business Growth Recommendations",
             ],
-            "github": "https://github.com/akritidas/sales-performance-dashboard",
+            "github": "https://github.com/AkritiDas/Sales-Performance-Analytics-Dashboard-",
             "is_featured": True,
         },
 
@@ -379,7 +379,7 @@ PROFILE_DATA = {
                 "Attrition Trend Identification",
                 "Data-Driven Retention Recommendations",
             ],
-            "github": "https://github.com/akritidas/hr-attrition-analysis",
+            "github": "https://github.com/AkritiDas/HR-Attrition-Analysis",
             "is_featured": True,
         },
 
